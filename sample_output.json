@@ -1,0 +1,82 @@
+{
+  "week_of": "2026-08-17",
+  "days": [
+    {
+      "day": "Monday",
+      "date": "2026-08-17",
+      "platform": "Instagram",
+      "time": "11:30",
+      "theme": "behind-the-scenes roasting process",
+      "content_idea": "Reel: 45-second timelapse of a roast batch, first crack sound included, roaster narrating over voiceover.",
+      "caption": "Monday means one thing here: the roaster's on before most of you have had coffee number one. This batch is a washed Ethiopian, first crack right around 9 minutes in — that little crackle is basically our favorite sound in the building. Come smell it in person, it's better than the video, we promise.",
+      "hashtags": ["#specialtycoffee", "#coffeeroaster", "#behindthebeans", "#freshroasted"],
+      "reason": "Monday BTS content builds trust in the craft early in the week when engagement on process content tends to be highest."
+    },
+    {
+      "day": "Tuesday",
+      "date": "2026-08-18",
+      "platform": "TikTok",
+      "time": "18:00",
+      "theme": "brewing tips & how-tos",
+      "content_idea": "Quick how-to: 'the one pour-over mistake everyone makes' — bloom timing demo.",
+      "caption": "You're probably under-blooming your pour-over. 30 seconds, not 5. We know, we've made every mistake in this video too before we figured it out the hard way.",
+      "hashtags": ["#pourover", "#coffeetips", "#howtomakecoffee", "#coffeetok"],
+      "reason": "TikTok evening slot suits quick-tip video content and reaches WFH professionals winding down."
+    },
+    {
+      "day": "Wednesday",
+      "date": "2026-08-19",
+      "platform": "Instagram",
+      "time": "12:00",
+      "theme": "single-origin bean spotlights",
+      "content_idea": "Carousel: tasting notes graphic + map pin of the farm region for this week's single-origin.",
+      "caption": "This week's single-origin is from Huila, Colombia — bright, a little like stone fruit, finishes clean. We could describe it with fancier words but honestly 'tastes like a good peach said hello' is closer to the truth. Swipe for the full breakdown.",
+      "hashtags": ["#singleorigin", "#colombiancoffee", "#coffeetasting", "#thirdwavecoffee"],
+      "reason": "Midweek carousel content performs well for education-style posts and gives the audience new vocabulary to talk about coffee."
+    },
+    {
+      "day": "Thursday",
+      "date": "2026-08-20",
+      "platform": "LinkedIn",
+      "time": "09:00",
+      "theme": "sustainability & farmer partnerships",
+      "content_idea": "Short post + photo: 3-year direct-trade partnership update with the Huila farm cooperative, pricing above market rate.",
+      "caption": "Three years ago we started buying direct from a small cooperative in Huila, Colombia, paying above market price with a multi-year commitment instead of one-off purchases. This week's single-origin release is a result of that relationship holding. Sourcing stories are easy to say and harder to actually keep, so here's an update on how it's going.",
+      "hashtags": ["#directtrade", "#sustainablecoffee", "#supplychain"],
+      "reason": "LinkedIn is reserved for business-facing sustainability content per the brief, posted once weekly on a weekday morning when professional audiences are active."
+    },
+    {
+      "day": "Friday",
+      "date": "2026-08-21",
+      "platform": "TikTok",
+      "time": "17:30",
+      "theme": "customer/barista stories",
+      "content_idea": "Day-in-the-life: follow a barista through opening shift, quick interview clips about their favorite order.",
+      "caption": "Meet Jordan, who opens the shop most mornings and has strong, slightly unhinged opinions about oat milk ratios. Friday felt like the right day to let a real human talk instead of us.",
+      "hashtags": ["#dayinthelife", "#baristalife", "#coffeeshop", "#meettheteam"],
+      "reason": "Friday personality-driven content tends to get shared more, and it balances out the week's more educational posts."
+    },
+    {
+      "day": "Saturday",
+      "date": "2026-08-22",
+      "platform": "Instagram",
+      "time": "10:00",
+      "theme": "new seasonal menu items",
+      "content_idea": "Photo post: launch of the new seasonal drink, styled shot, short caption teasing limited availability.",
+      "caption": "New seasonal drink is finally out: brown butter oat latte, available until the brown butter runs out (so, probably not that long, we made a normal amount, not a marketing-stunt amount). In the cafe today.",
+      "hashtags": ["#seasonalmenu", "#newdrink", "#coffeeshop", "#limitedtime"],
+      "reason": "Saturday morning is peak weekend foot-traffic time, ideal for a product-launch post aimed at driving same-day visits."
+    },
+    {
+      "day": "Sunday",
+      "date": "2026-08-23",
+      "platform": "Instagram",
+      "time": "19:00",
+      "theme": "behind-the-scenes roasting process",
+      "content_idea": "Reel: cupping session at the roastery, team scoring a new sample lot on the table.",
+      "caption": "Sunday cupping session: five of us, one new sample lot from a farm we haven't worked with yet, and a lot of very serious note-taking about something that is, at the end of the day, just very good coffee. Verdict pending.",
+      "hashtags": ["#cupping", "#coffeenerds", "#specialtycoffee", "#comingsoon"],
+      "reason": "Reprises the BTS theme to close the week, but with a different format and product angle so it doesn't feel repetitive of Monday's post."
+    }
+  ]
+}
